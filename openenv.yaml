@@ -1,0 +1,10 @@
+
+name: support-agent-env
+description: Advanced customer support environment
+
+reward_range: [0.0,1.0]
+
+tasks:
+ - easy
+ - medium
+ - hard
